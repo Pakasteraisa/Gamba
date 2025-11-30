@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3 uid="uid://b6gfrivywnkvw"]
+
+[ext_resource type="Script" path="res://Main.cs" id="1_8ywx4"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_8ywx4")
+
+[node name="Button" type="Button" parent="."]
+offset_left = 368.0
+offset_top = 225.0
+offset_right = 619.0
+offset_bottom = 468.0
+text = "BUTON"
+
+[node name="PlusOneButton" type="Button" parent="."]
+offset_left = 161.0
+offset_top = 591.0
+offset_right = 297.0
+offset_bottom = 717.0
+text = "1"
+
+[node name="PlusTenButton" type="Button" parent="."]
+offset_left = 337.0
+offset_top = 589.0
+offset_right = 486.0
+offset_bottom = 720.0
+text = "10"
+
+[connection signal="pressed" from="Button" to="." method="OnSlotButtonPressed"]
+[connection signal="pressed" from="PlusOneButton" to="." method="OnPlusOneButtonPressed"]
+[connection signal="pressed" from="PlusTenButton" to="." method="OnPlusTenButtonPressed"]
